@@ -5,25 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KAIKA SYSTEMS｜AI業務改善</title>
 <meta name="description" content="KAIKA SYSTEMS — AIで業務のムダをなくし、本来の力を開花させる。業務改善診断・AIツール開発・自動化支援。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#1a2333;
-  --ink-soft:#4a5568;
-  --accent:#d33f2e;      /* 朱色 */
-  --accent-deep:#a92f21;
-  --navy:#1f3a5f;
-  --bg:#faf8f5;          /* 生成り */
-  --card:#ffffff;
-  --line:#e6e0d8;
-  --radius:14px;
+  --ink:#2b3229;         /* 深いオリーブ */
+  --ink-soft:#5f685a;
+  --accent:#1c6b47;      /* 深緑 */
+  --accent-deep:#155238;
+  --navy:#2e4a3c;        /* 落ち着いた緑（旧navyの役割） */
+  --terra:#c96a4a;       /* 開花モチーフの柔らかい朱 */
+  --bg:#f6f3ea;          /* 温かいクリーム */
+  --card:#fffdf6;
+  --line:#e6e0d0;
+  --radius:16px;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",system-ui,sans-serif;
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",system-ui,sans-serif;
   color:var(--ink);
   background:var(--bg);
-  line-height:1.75;
+  line-height:1.85;
   -webkit-font-smoothing:antialiased;
 }
 img,video{max-width:100%;display:block}
@@ -32,9 +37,9 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- header ---------- */
 header{
-  background:linear-gradient(160deg,#1f3a5f 0%,#16283f 100%);
-  color:#fff;
-  padding:64px 0 56px;
+  background:linear-gradient(165deg,#f6f3ea 0%,#efead9 100%);
+  color:var(--ink);
+  padding:72px 0 60px;
   text-align:center;
   position:relative;
   overflow:hidden;
@@ -42,35 +47,37 @@ header{
 header::after{ /* 開花モチーフのアクセント */
   content:"";
   position:absolute;inset:auto -60px -80px auto;
-  width:240px;height:240px;border-radius:50%;
-  background:radial-gradient(circle at 30% 30%, rgba(211,63,46,.55), rgba(211,63,46,0) 65%);
+  width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(201,106,74,.22), rgba(201,106,74,0) 65%);
   pointer-events:none;
 }
 .brand{
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(30px,8vw,44px);
+  font-family:var(--serif);
+  font-size:clamp(28px,7.4vw,42px);
   letter-spacing:.14em;
-  font-weight:700;
+  font-weight:600;
+  color:var(--ink);
 }
-.brand .dot{color:var(--accent)}
+.brand .dot{color:var(--terra)}
 .tagline{
-  margin-top:14px;
+  margin-top:16px;
+  font-family:var(--serif);
   font-size:clamp(15px,4.2vw,19px);
   font-weight:600;
-  letter-spacing:.04em;
+  letter-spacing:.06em;
 }
 .tagline-sub{
   margin-top:10px;
   font-size:13px;
-  color:#c6d2e2;
+  color:var(--ink-soft);
   letter-spacing:.06em;
 }
 .hero-cta{
-  display:inline-block;margin-top:28px;
+  display:inline-block;margin-top:30px;
   background:var(--accent);color:#fff;
-  padding:13px 30px;border-radius:999px;
+  padding:13px 32px;border-radius:999px;
   font-size:15px;font-weight:700;letter-spacing:.05em;
-  box-shadow:0 4px 14px rgba(211,63,46,.35);
+  box-shadow:0 4px 16px rgba(28,107,71,.25);
 }
 .hero-cta:active{transform:translateY(1px)}
 
@@ -82,9 +89,11 @@ section{padding:52px 0}
   text-transform:uppercase;
 }
 h2{
+  font-family:var(--serif);
   font-size:clamp(21px,5.6vw,26px);
   margin:6px 0 8px;
-  letter-spacing:.03em;
+  letter-spacing:.05em;
+  font-weight:600;
 }
 .sec-lead{color:var(--ink-soft);font-size:14.5px;margin-bottom:28px}
 
@@ -99,19 +108,19 @@ h2{
 }
 .work-media{
   aspect-ratio:16/9;
-  background:repeating-linear-gradient(45deg,#eef1f5 0 12px,#e7ebf1 12px 24px);
+  background:repeating-linear-gradient(45deg,#f0ecdd 0 12px,#e9e4d2 12px 24px);
   display:flex;align-items:center;justify-content:center;
-  color:#8b96a5;font-size:13px;letter-spacing:.05em;
+  color:#8a927f;font-size:13px;letter-spacing:.05em;
   text-align:center;padding:0 16px;
 }
 .work-body{padding:18px 20px 20px}
 .work-tag{
   display:inline-block;
   font-size:11px;font-weight:700;
-  color:var(--navy);
-  background:#e8eef6;
-  border-radius:6px;
-  padding:2px 9px;
+  color:var(--accent);
+  background:rgba(28,107,71,.08);
+  border-radius:999px;
+  padding:2px 12px;
   margin-bottom:8px;letter-spacing:.05em;
 }
 .work-title{font-size:17.5px;font-weight:700;letter-spacing:.02em}
@@ -119,11 +128,11 @@ h2{
 .work-point{
   margin-top:10px;
   font-size:13px;
-  background:#fdf3f1;
+  background:rgba(28,107,71,.06);
   border-left:3px solid var(--accent);
   padding:8px 12px;
-  border-radius:0 8px 8px 0;
-  color:#7c3a31;
+  border-radius:0 10px 10px 0;
+  color:#3f5a4a;
 }
 
 /* ---------- other works grid ---------- */
@@ -140,15 +149,15 @@ h2{
 }
 .grid-thumb{
   aspect-ratio:4/3;
-  background:repeating-linear-gradient(45deg,#eef1f5 0 12px,#e7ebf1 12px 24px);
+  background:repeating-linear-gradient(45deg,#f0ecdd 0 12px,#e9e4d2 12px 24px);
   display:flex;align-items:center;justify-content:center;
-  color:#9aa4b2;font-size:11px;text-align:center;padding:0 8px;
+  color:#9aa08f;font-size:11px;text-align:center;padding:0 8px;
 }
 .grid-name{font-size:12px;font-weight:600;padding:8px 10px;line-height:1.45}
 
 /* ---------- 業務改善診断 ---------- */
 .shindan{
-  background:linear-gradient(160deg,#fff 0%,#fdf6f0 100%);
+  background:linear-gradient(160deg,#fffdf6 0%,#f6f1e2 100%);
   border:1px solid var(--line);
   border-radius:var(--radius);
   padding:28px 24px;
@@ -185,9 +194,9 @@ h2{
 }
 .about-icon{
   flex:0 0 64px;height:64px;border-radius:50%;
-  background:linear-gradient(135deg,var(--navy),#2f5484);
+  background:linear-gradient(135deg,var(--navy),#4c6b57);
   display:flex;align-items:center;justify-content:center;
-  color:#fff;font-family:Georgia,serif;font-size:24px;font-weight:700;
+  color:#fff;font-family:var(--serif);font-size:24px;font-weight:600;
 }
 .about-body{font-size:14px;color:var(--ink-soft)}
 .about-name{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}
@@ -200,9 +209,9 @@ h2{
   border-radius:var(--radius);
   padding:36px 24px;
 }
-.contact p{font-size:14px;color:#c6d2e2;margin-bottom:18px}
-.contact .hero-cta{margin-top:0}
-.sns-row{margin-top:18px;font-size:13px;color:#9fb2ca}
+.contact p{font-size:14px;color:#d7e0d3;margin-bottom:18px}
+.contact .hero-cta{margin-top:0;background:#fffdf6;color:var(--navy);box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.sns-row{margin-top:18px;font-size:13px;color:#b9c7b6}
 .sns-row a{text-decoration:underline;text-underline-offset:3px}
 
 footer{
@@ -312,7 +321,7 @@ footer{
         <li>経営者向け要約1枚 ＋ 詳細な診断書をお渡し</li>
       </ul>
       <div style="text-align:center;margin-top:20px">
-        <a class="hero-cta" href="shindan.html" style="background:var(--navy);box-shadow:0 4px 14px rgba(31,58,95,.3)">診断メニューの詳細を見る</a>
+        <a class="hero-cta" href="shindan.html" style="background:var(--navy);box-shadow:0 4px 14px rgba(46,74,60,.25)">診断メニューの詳細を見る</a>
       </div>
     </div>
   </div>
