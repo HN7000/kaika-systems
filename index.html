@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAIKA SYSTEMS｜AI業務改善</title>
+<meta name="description" content="KAIKA SYSTEMS — AIで業務のムダをなくし、本来の力を開花させる。業務改善診断・AIツール開発・自動化支援。">
+<style>
+:root{
+  --ink:#1a2333;
+  --ink-soft:#4a5568;
+  --accent:#d33f2e;      /* 朱色 */
+  --accent-deep:#a92f21;
+  --navy:#1f3a5f;
+  --bg:#faf8f5;          /* 生成り */
+  --card:#ffffff;
+  --line:#e6e0d8;
+  --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+header{
+  background:linear-gradient(160deg,#1f3a5f 0%,#16283f 100%);
+  color:#fff;
+  padding:64px 0 56px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+header::after{ /* 開花モチーフのアクセント */
+  content:"";
+  position:absolute;inset:auto -60px -80px auto;
+  width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(211,63,46,.55), rgba(211,63,46,0) 65%);
+  pointer-events:none;
+}
+.brand{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(30px,8vw,44px);
+  letter-spacing:.14em;
+  font-weight:700;
+}
+.brand .dot{color:var(--accent)}
+.tagline{
+  margin-top:14px;
+  font-size:clamp(15px,4.2vw,19px);
+  font-weight:600;
+  letter-spacing:.04em;
+}
+.tagline-sub{
+  margin-top:10px;
+  font-size:13px;
+  color:#c6d2e2;
+  letter-spacing:.06em;
+}
+.hero-cta{
+  display:inline-block;margin-top:28px;
+  background:var(--accent);color:#fff;
+  padding:13px 30px;border-radius:999px;
+  font-size:15px;font-weight:700;letter-spacing:.05em;
+  box-shadow:0 4px 14px rgba(211,63,46,.35);
+}
+.hero-cta:active{transform:translateY(1px)}
+
+/* ---------- sections ---------- */
+section{padding:52px 0}
+.sec-label{
+  color:var(--accent);
+  font-size:12px;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;
+}
+h2{
+  font-size:clamp(21px,5.6vw,26px);
+  margin:6px 0 8px;
+  letter-spacing:.03em;
+}
+.sec-lead{color:var(--ink-soft);font-size:14.5px;margin-bottom:28px}
+
+/* ---------- works ---------- */
+.work-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  margin-bottom:26px;
+  box-shadow:0 2px 10px rgba(31,58,95,.06);
+}
+.work-media{
+  aspect-ratio:16/9;
+  background:repeating-linear-gradient(45deg,#eef1f5 0 12px,#e7ebf1 12px 24px);
+  display:flex;align-items:center;justify-content:center;
+  color:#8b96a5;font-size:13px;letter-spacing:.05em;
+  text-align:center;padding:0 16px;
+}
+.work-body{padding:18px 20px 20px}
+.work-tag{
+  display:inline-block;
+  font-size:11px;font-weight:700;
+  color:var(--navy);
+  background:#e8eef6;
+  border-radius:6px;
+  padding:2px 9px;
+  margin-bottom:8px;letter-spacing:.05em;
+}
+.work-title{font-size:17.5px;font-weight:700;letter-spacing:.02em}
+.work-desc{font-size:14px;color:var(--ink-soft);margin-top:6px}
+.work-point{
+  margin-top:10px;
+  font-size:13px;
+  background:#fdf3f1;
+  border-left:3px solid var(--accent);
+  padding:8px 12px;
+  border-radius:0 8px 8px 0;
+  color:#7c3a31;
+}
+
+/* ---------- other works grid ---------- */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+  gap:14px;
+}
+.grid-item{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:10px;
+  overflow:hidden;
+}
+.grid-thumb{
+  aspect-ratio:4/3;
+  background:repeating-linear-gradient(45deg,#eef1f5 0 12px,#e7ebf1 12px 24px);
+  display:flex;align-items:center;justify-content:center;
+  color:#9aa4b2;font-size:11px;text-align:center;padding:0 8px;
+}
+.grid-name{font-size:12px;font-weight:600;padding:8px 10px;line-height:1.45}
+
+/* ---------- 業務改善診断 ---------- */
+.shindan{
+  background:linear-gradient(160deg,#fff 0%,#fdf6f0 100%);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px 24px;
+}
+.price-badge{
+  display:inline-flex;align-items:baseline;gap:4px;
+  color:var(--accent-deep);
+  font-weight:800;
+  margin:4px 0 12px;
+}
+.price-badge .num{font-size:38px;letter-spacing:.02em}
+.price-badge .unit{font-size:16px}
+.shindan ul{list-style:none;margin:14px 0}
+.shindan li{
+  font-size:14px;
+  padding:7px 0 7px 28px;
+  position:relative;
+  border-bottom:1px dashed var(--line);
+}
+.shindan li::before{
+  content:"✓";
+  position:absolute;left:4px;top:7px;
+  color:var(--accent);font-weight:700;
+}
+.shindan .note{font-size:12px;color:var(--ink-soft);margin-top:14px}
+
+/* ---------- about ---------- */
+.about-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:26px 24px;
+  display:flex;gap:18px;align-items:flex-start;
+}
+.about-icon{
+  flex:0 0 64px;height:64px;border-radius:50%;
+  background:linear-gradient(135deg,var(--navy),#2f5484);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:Georgia,serif;font-size:24px;font-weight:700;
+}
+.about-body{font-size:14px;color:var(--ink-soft)}
+.about-name{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}
+
+/* ---------- contact ---------- */
+.contact{
+  text-align:center;
+  background:var(--navy);
+  color:#fff;
+  border-radius:var(--radius);
+  padding:36px 24px;
+}
+.contact p{font-size:14px;color:#c6d2e2;margin-bottom:18px}
+.contact .hero-cta{margin-top:0}
+.sns-row{margin-top:18px;font-size:13px;color:#9fb2ca}
+.sns-row a{text-decoration:underline;text-underline-offset:3px}
+
+footer{
+  text-align:center;
+  font-size:11.5px;
+  color:#9aa4b2;
+  padding:28px 0 40px;
+  letter-spacing:.06em;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">KAIKA<span class="dot">・</span>SYSTEMS</div>
+    <p class="tagline">眠っている力を、仕組みで開花させる。</p>
+    <p class="tagline-sub">AI業務改善パートナー｜業務効率化ツール開発｜自動化支援</p>
+    <a class="hero-cta" href="#shindan">業務改善診断について</a>
+  </div>
+</header>
+
+<!-- ================ 制作実績 ================ -->
+<section id="works">
+  <div class="wrap">
+    <div class="sec-label">Works</div>
+    <h2>制作実績</h2>
+    <p class="sec-lead">Claude などの AI を活用し、実際に業務で動くツールを設計から運用まで一人で作っています。</p>
+
+    <!-- 代表作1 -->
+    <div class="work-card">
+      <video class="work-media" controls muted playsinline preload="metadata" poster="assets/works/web/nyushukkin_poster.jpg">
+        <source src="assets/works/web/nyushukkin.mp4" type="video/mp4">
+      </video>
+      <div class="work-body">
+        <span class="work-tag">業務の見える化</span>
+        <div class="work-title">入出金管理システム</div>
+        <p class="work-desc">複数の口座・カードの入出金を1画面に集約し、残高と流れをひと目で把握できるシステム。</p>
+        <p class="work-point">ここが効く：日々の入出金と収支の流れを、迷わず把握できる形に。</p>
+      </div>
+    </div>
+
+    <!-- 代表作2 -->
+    <div class="work-card">
+      <img class="work-media" src="assets/works/web/n8n.png" alt="n8nによる業務自動化フロー図" loading="lazy" style="object-fit:cover">
+      <div class="work-body">
+        <span class="work-tag">自動化</span>
+        <div class="work-title">n8n による業務自動化</div>
+        <p class="work-desc">メールの受信をきっかけに、内容の読み取り・表への記録・通知・書類との照合までを自動で行う仕組み。人手の転記をゼロにします。</p>
+        <p class="work-point">ここが効く：「人が手でやっている転記・通知は自動化できる」ことの証拠。</p>
+      </div>
+    </div>
+
+    <!-- 代表作3 -->
+    <div class="work-card">
+      <video class="work-media" controls muted playsinline preload="metadata" poster="assets/works/web/mori_poster.jpg">
+        <source src="assets/works/web/mori.mp4" type="video/mp4">
+      </video>
+      <div class="work-body">
+        <span class="work-tag">3D・見える化</span>
+        <div class="work-title">森の広場システム</div>
+        <p class="work-desc">複数のAIが働く様子を、3Dの「森の広場」で見える化したシステム。誰が何を作業中か、ゲームのようにひと目で分かります。</p>
+        <p class="work-point">ここが効く：技術力と完成度の証明。動画で「実際に動く」ことを見せる代表作。</p>
+      </div>
+    </div>
+
+    <!-- 代表作4 -->
+    <div class="work-card">
+      <video class="work-media" controls muted playsinline preload="metadata" poster="assets/works/web/onsei_poster.jpg">
+        <source src="assets/works/web/onsei.mp4" type="video/mp4">
+      </video>
+      <div class="work-body">
+        <span class="work-tag">AIツール</span>
+        <div class="work-title">音声認識入力ソフト</div>
+        <p class="work-desc">話すだけで文字入力が完了する自作の音声入力アプリ。手を止めずにメモや記録が終わります。</p>
+        <p class="work-point">ここが効く：「入力作業の時間を減らす」という診断テーマに直結する実例。</p>
+      </div>
+    </div>
+
+    <!-- その他の制作物 -->
+    <h2 style="margin-top:40px;font-size:19px">その他の制作物</h2>
+    <p class="sec-lead">大小あわせて、これまでに作ってきたものの一部です。</p>
+    <div class="grid">
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+      <div class="grid-item"><div class="grid-thumb">[サムネイル]</div><div class="grid-name">（制作物名）</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================ 業務改善診断 ================ -->
+<section id="shindan">
+  <div class="wrap">
+    <div class="sec-label">Service</div>
+    <h2>業務改善診断</h2>
+    <p class="sec-lead">業務のムダ・原因・改善可能性を見える化します。</p>
+
+    <div class="shindan">
+      <p style="font-size:14px">事業と日々の業務を丁寧にお聞きし、「何を変えると、時間・費用・対応力の改善につながるか」を診断書の形でお渡しします。</p>
+      <ul>
+        <li>業務全体の棚卸しと、時間を奪っている作業の特定</li>
+        <li>ミス・手戻り・属人化など、品質と継続性のリスク確認</li>
+        <li>AIを使う改善・使わない改善の両方を検討</li>
+        <li>経営者向け要約1枚 ＋ 詳細な診断書をお渡し</li>
+      </ul>
+      <div style="text-align:center;margin-top:20px">
+        <a class="hero-cta" href="shindan.html" style="background:var(--navy);box-shadow:0 4px 14px rgba(31,58,95,.3)">診断メニューの詳細を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================ 自己紹介 ================ -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-label">About</div>
+    <h2>私について</h2>
+    <div class="about-card">
+      <div class="about-icon">K</div>
+      <div class="about-body">
+        <div class="about-name">（お名前）<span style="font-size:12px;font-weight:600;color:var(--ink-soft);margin-left:8px">AI業務改善パートナー</span></div>
+        <p>［仮テキスト］AIを日常的に使い込み、業務を効率化するツールを多数制作。「作って終わり」ではなく、現場で安定して使えるところまで伴走します。（ヒロさん：人柄が伝わる2〜3文をください）</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================ 連絡先 ================ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2 style="color:#fff">お問い合わせ</h2>
+      <p>業務のお困りごと、お気軽にご相談ください。</p>
+      <a class="hero-cta" href="mailto:（メールアドレス未定）">メールで相談する</a>
+      <div class="sns-row">Instagram：<a href="#">（アカウント未定）</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 KAIKA SYSTEMS</footer>
+
+</body>
+</html>
